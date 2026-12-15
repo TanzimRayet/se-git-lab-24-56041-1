@@ -8,3 +8,6 @@ All notable project documentation changes will be recorded here.
 
 ## [T-01]
 - Added student login user story and acceptance criteria.
+
+## [T-02]
+- Added academic task management user story and acceptance criteria.
