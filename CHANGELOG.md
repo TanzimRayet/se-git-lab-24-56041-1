@@ -1,0 +1,7 @@
+# Changelog
+
+All notable project documentation changes will be recorded here.
+
+## [1.0.0] - Initial Setup
+- Created the project repository structure.
+- Added README, changelog, and project features documentation.
