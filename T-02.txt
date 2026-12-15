@@ -1,0 +1,14 @@
+Card Serial: T-02
+Title: Create and Manage Academic Tasks
+
+User Story:
+As a student,
+I want to create and manage academic tasks with due dates,
+So that I can organize my assignments and track my academic work.
+
+Acceptance Criteria:
+1. A student can create a task with a title and due date.
+2. A student can optionally add a task description.
+3. The system displays saved tasks in a task list.
+4. A student can update a task's status to In Progress or Done.
+5. The system shows the due date for each task.

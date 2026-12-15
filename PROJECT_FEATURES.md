@@ -12,5 +12,12 @@ Acceptance criteria:
 - Mask the password field.
 - Require authentication before showing the student's task list.
 
-### T-02: Create and Manage Tasks
-Students can create academic tasks with a title, description, and due date, then view and update their task status.
+### T-02: Create and Manage Academic Tasks
+Students can create tasks with titles, descriptions, and due dates, view saved tasks, and update their task status.
+
+Acceptance criteria:
+- Create a task with a title and due date.
+- Optionally add a description.
+- Display saved tasks in a task list.
+- Update a task status to In Progress or Done.
+- Display each task's due date.
