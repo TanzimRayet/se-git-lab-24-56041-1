@@ -6,8 +6,8 @@ All notable project documentation changes will be recorded here.
 - Created the project repository structure.
 - Added README, changelog, and project features documentation.
 
-## [T-01]
-- Added student login user story and acceptance criteria.
+## [T-01] - Teacher Login
+- Added teacher login user story and acceptance criteria.
 
-## [T-02]
-- Added academic task management user story and acceptance criteria.
+## [T-02] - Catalog Search
+- Added teacher catalog search user story and acceptance criteria.
