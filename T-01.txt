@@ -1,0 +1,14 @@
+Card Serial: T-01
+Title: Student Login
+
+User Story:
+As a student,
+I want to log in using my registered email address and password,
+So that I can securely access my personal task list.
+
+Acceptance Criteria:
+1. The system provides email and password fields.
+2. The system allows login when valid credentials are entered.
+3. The system displays an error message when credentials are invalid.
+4. Password input is masked.
+5. A student cannot access the task list without logging in.
