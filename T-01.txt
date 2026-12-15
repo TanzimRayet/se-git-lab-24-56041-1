@@ -1,14 +1,14 @@
 Card Serial: T-01
-Title: Student Login
+Title: Teacher Login
 
 User Story:
-As a student,
-I want to log in using my registered email address and password,
-So that I can securely access my personal task list.
+As a teacher,
+I want to log in with my teacher ID and password,
+So that I can securely access my library account.
 
 Acceptance Criteria:
-1. The system provides email and password fields.
-2. The system allows login when valid credentials are entered.
-3. The system displays an error message when credentials are invalid.
-4. Password input is masked.
-5. A student cannot access the task list without logging in.
+1. A teacher can enter a valid teacher ID and password.
+2. The system accepts valid teacher credentials.
+3. Invalid credentials are rejected with a clear error message.
+4. Successful login opens the Teacher Dashboard.
+5. A user cannot access teacher-only features without authentication.

@@ -1,23 +1,18 @@
 # Project Features
 
-## Planned Features
-
-### T-01: Student Login
-Students can sign in using their registered email address and password so that they can access their own task list.
+## T-01: Teacher Login
+As a teacher, I want to log in with my teacher ID and password so that I can securely access my library account.
 
 Acceptance criteria:
-- Provide email and password fields.
-- Allow access with valid credentials.
-- Display an error for invalid credentials.
-- Mask the password field.
-- Require authentication before showing the student's task list.
+- Valid teacher ID and password are accepted.
+- Invalid credentials are rejected with a clear error message.
+- Successful login opens the Teacher Dashboard.
+- Teacher-only features require authentication.
 
-### T-02: Create and Manage Academic Tasks
-Students can create tasks with titles, descriptions, and due dates, view saved tasks, and update their task status.
+## T-02: Search Catalog and View Book Details
+As a teacher, I want to search the catalog and view book details so that I can find reference materials for my courses.
 
 Acceptance criteria:
-- Create a task with a title and due date.
-- Optionally add a description.
-- Display saved tasks in a task list.
-- Update a task status to In Progress or Done.
-- Display each task's due date.
+- Teachers can search the book catalog.
+- Search results show title, author, edition and availability.
+- Teachers can open a result to view full book details.
