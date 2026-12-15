@@ -11,3 +11,4 @@ All notable project documentation changes will be recorded here.
 
 ## [T-02] - Catalog Search
 - Added teacher catalog search user story and acceptance criteria.
+- Documented book details and availability status.
