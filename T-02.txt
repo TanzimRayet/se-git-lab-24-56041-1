@@ -1,14 +1,13 @@
 Card Serial: T-02
-Title: Create and Manage Academic Tasks
+Title: Search Catalog and View Book Details
 
 User Story:
-As a student,
-I want to create and manage academic tasks with due dates,
-So that I can organize my assignments and track my academic work.
+As a teacher,
+I want to search the catalog and view book details,
+So that I can find reference materials for my courses.
 
 Acceptance Criteria:
-1. A student can create a task with a title and due date.
-2. A student can optionally add a task description.
-3. The system displays saved tasks in a task list.
-4. A student can update a task's status to In Progress or Done.
-5. The system shows the due date for each task.
+1. A teacher can search the book catalog.
+2. Search results display the book title, author, edition and availability.
+3. A teacher can open a search result to view full book details.
+4. The system shows whether each book is available or unavailable.
