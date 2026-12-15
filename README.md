@@ -1,16 +1,17 @@
-# Student Task Management System
+# Library Management System
 
+**Student:** Tanzim Rayet  
 **Student ID:** 24-56041-1  
-**Group:** G-8  
+**Group:** 08  
 **Section:** K
 
 ## Project Overview
-The Student Task Management System is a simple project concept for helping students organize academic tasks, assignments, and deadlines in one place.
+The Library Management System is a web-based system concept for managing academic library services. It supports teachers, students, librarians, staff and administrators through role-based library functions.
 
-## Main Goals
-- Allow students to create and manage academic tasks.
-- Help students track task deadlines and completion status.
-- Keep task information organized and easy to review.
+## Teacher Features
+- Secure teacher login using teacher ID and password.
+- Search the library catalog.
+- View book details, including title, author, edition and availability.
 
 ## Project Information
-This repository is created for the Final Lab Task 01: Git Workflow.
+This repository is maintained for the Library Management System group project and Final Lab Task 01: Git Workflow.
