@@ -16,3 +16,5 @@ Acceptance criteria:
 - Teachers can search the book catalog.
 - Search results show title, author, edition and availability.
 - Teachers can open a result to view full book details.
+
+- The availability status is clearly shown for each search result.
